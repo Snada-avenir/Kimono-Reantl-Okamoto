@@ -7,7 +7,7 @@ const stripe = new Stripe(process.env.STRIPE_SECRET_KEY);
 // 金額はサーバー側で定義します（ブラウザからの金額は使いません）
 const PLANS = {
   '30':  { amount: 16500, name: '30分撮影コース' },
-  '60':  { amount: 29800, name: '60分撮影コース' },
+  '60':  { amount: 29700, name: '60分撮影コース' },
   '120': { amount: 38500, name: '120分撮影コース' }
 };
 
